@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+     <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+    <script src="bootstrap/js/bootstrap.min.js"></script>
+</head>
+<body>
+     <form action="" class="p-5">
+       <h2 class="text-center">login form</h2>
+        <div class="row">
+  <div class="col-6">
+    <label for="email" class="fw-bold">Email</label><br>
+    <input type="email" class="form-control" placeholder="yourname@gmail.com" required>
+  </div>
+  <div class="col-6">
+    <label for="password" class="fw-bold">Password</label><br>
+    <input type="password" class="form-control" placeholder="Enter Your Password" required>
+  </div>
+</div>
+<label for="address" class="fw-bold">Address</label><br>
+<input type="text" class="form-control" placeholder="1234 Main 52" required >
+<label for="address2" class="fw-bold">Address 2</label>
+<input type="text" class="form-control" placeholder="Apartment,Studio,2nd Floor" required>
+
+      <div class="row">
+  <div class="col-5">
+    <label for="city" class="fw-bold">City</label><br>
+    <input type="text" class="form-control" required>
+  </div>
+  <div class="col-5">
+    <label for="state" class="fw-bold">State</label><br>
+    <select name="" id="state" class="form-control">
+            <option value="" disabled>--Select--</option>
+            <option value="">Washington Dc</option>
+            <option value="">Carlifonia</option>
+            <option value="">New York</option>
+            <option value="">Texas</option>
+            <option value="">Florida</option>
+            <option value="">Illinois</option>
+        </select>
+  </div>
+  <div class="col-2">
+    <label for="zip" class="fw-bold">Zip</label><br>
+    <input type="zip" class="form-control" placeholder="" required>
+  </div>
+</div>
+<input type="checkbox">
+<label for="checkout" class="fw-bold">Check me out</label><br>
+<button class="btn btn-primary mt-3">Sign in</button>
+
+
+
+        </div>
+     </form>
+    
+</body>
+</html>
